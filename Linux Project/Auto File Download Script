@@ -1,0 +1,13 @@
+#!/bin/bash
+# Auto File Download Script
+# Author: Harsh
+# Date: 2025
+
+echo "----- Auto File Downloader -----"
+
+URL="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+
+echo "Downloading file from: $URL"
+wget $URL
+
+echo "Download complete!"
