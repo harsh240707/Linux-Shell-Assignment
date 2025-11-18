@@ -1,0 +1,17 @@
+#!/bin/bash
+# System Monitor Script
+# Author: Harsh
+# Date: 2025
+
+logfile="system_log.txt"
+
+while true
+do
+    echo "Time: $(date)" >> $logfile
+    echo "CPU Usage:" >> $logfile
+    top -bn1 | grep "Cpu" >> $logfile
+    echo "Memory Usage:" >> $logfile
+    free -h >> $logfile
+    echo "----------------------" >> $logfile
+    sleep 5
+done
